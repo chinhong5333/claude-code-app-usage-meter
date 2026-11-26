@@ -1,0 +1,11 @@
+{
+  "name": "local-mods",
+  "owner": { "name": "chinhong5333" },
+  "plugins": [
+    {
+      "name": "usage-band",
+      "source": "./usage-band",
+      "description": "One-line panel above the prompt: 5-hour, weekly and Fable weekly usage limits."
+    }
+  ]
+}

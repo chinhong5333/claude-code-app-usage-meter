@@ -1,0 +1,7 @@
+{
+  "name": "usage-band",
+  "version": "0.1.0",
+  "description": "One-line panel above the prompt: 5-hour, weekly and Fable weekly usage limits.",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
